@@ -1,0 +1,72 @@
+{
+  "books": [
+    {
+      "book": "AI n GenAI",
+      "topics": [
+        { "name": "Generative AI", "keywords": ["genai", "gpt", "llm", "openai"] },
+        { "name": "RAG Architecture", "keywords": ["rag", "retrieval", "embedding", "vector"] },
+        { "name": "Prompt Engineering", "keywords": ["prompt", "few shot", "chain of thought"] },
+        { "name": "Azure OpenAI", "keywords": ["azure openai", "aoai"] }
+      ]
+    },
+    {
+      "book": "DevOps n Automation",
+      "topics": [
+        { "name": "Terraform n IaC", "keywords": ["terraform", "iac"] },
+        { "name": "CI-CD Pipelines", "keywords": ["cicd", "pipeline", "github actions", "azure devops"] },
+        { "name": "Docker n Containers", "keywords": ["docker", "container", "kubernetes"] },
+        { "name": "Infrastructure", "keywords": ["infra", "network", "vnet", "subnet"] }
+      ]
+    },
+    {
+      "book": "Cloud n Infrastructure",
+      "topics": [
+        { "name": "Azure Platform", "keywords": ["azure", "resource group", "arm"] },
+        { "name": "Identity n Security", "keywords": ["entra", "azure ad", "iam", "oauth"] },
+        { "name": "Key Vault n Secrets", "keywords": ["key vault", "secret"] }
+      ]
+    },
+    {
+      "book": "Backend Engineering",
+      "topics": [
+        { "name": ".NET Core n C#", "keywords": [".net", "dotnet", "c#"] },
+        { "name": "ASP.NET Web API", "keywords": ["asp.net", "web api"] },
+        { "name": "Entity Framework Core", "keywords": ["ef core", "entity framework"] }
+      ]
+    },
+    {
+      "book": "Architecture n Design",
+      "topics": [
+        { "name": "Microservices Architecture", "keywords": ["microservices"] },
+        { "name": "Clean Architecture", "keywords": ["clean architecture"] },
+        { "name": "Domain Driven Design", "keywords": ["ddd", "domain driven"] },
+        { "name": "Event Driven Architecture", "keywords": ["event driven", "service bus", "kafka"] },
+        { "name": "System Design", "keywords": ["system design", "scalability"] }
+      ]
+    },
+    {
+      "book": "Databases n Data",
+      "topics": [
+        { "name": "Azure SQL", "keywords": ["azure sql"] },
+        { "name": "SQL Performance", "keywords": ["sql", "index", "execution plan"] },
+        { "name": "Data Modeling", "keywords": ["normalization", "schema"] }
+      ]
+    },
+    {
+      "book": "Project n Delivery",
+      "topics": [
+        { "name": "Project Management", "keywords": ["project", "delivery", "timeline"] },
+        { "name": "Agile n Scrum", "keywords": ["scrum", "agile", "sprint"] },
+        { "name": "Stakeholder Management", "keywords": ["stakeholder"] }
+      ]
+    },
+    {
+      "book": "Testing n Quality",
+      "topics": [
+        { "name": "Unit Testing", "keywords": ["unit test", "xunit", "nunit"] },
+        { "name": "Integration Testing", "keywords": ["integration test"] },
+        { "name": "Performance Testing", "keywords": ["performance test", "load test"] }
+      ]
+    }
+  ]
+}
